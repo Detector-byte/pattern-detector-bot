@@ -1,46 +1,34 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-06T02:25:57.097Z",
+  "updatedAt": "2026-12-06T02:31:23.278Z",
   "pairs": {
     "XAUUSD": {
       "5m": {
         "pair": "XAUUSD",
         "timeframe": "5m",
-        "updatedAt": "2026-12-06T02:25:57.075Z",
+        "updatedAt": "2026-12-06T02:31:23.247Z",
         "candleCount": 1500,
-        "analyzerStatus": "COMPLETED",
-        "rejectionStage": null,
+        "analyzerStatus": "REJECTED",
+        "rejectionStage": "ATR_VOLATILITY_GATE",
         "reason": null,
-        "atr": 0.20107357,
-        "atrPercent": 0.00005305,
+        "atr": 0.18785071,
+        "atrPercent": 0.00004956,
         "minimumATRPercent": 0.00005,
-        "rawCandidates": 3,
-        "acceptedPatterns": 3,
-        "returnedPatterns": 3,
-        "returnedPatternNames": [
-          "Liquidity Sweep (Sell-Side)",
-          "Rectangle Bottom",
-          "Rectangle Top"
-        ],
-        "institutionalSequence": {
-          "stage": "LIQUIDITY_SWEPT",
-          "score": 35,
-          "valid": false,
-          "direction": "BUY",
-          "completedStages": 1,
-          "missingStages": 4,
-          "conflicts": 0
-        }
+        "rawCandidates": 0,
+        "acceptedPatterns": 0,
+        "returnedPatterns": 0,
+        "returnedPatternNames": [],
+        "institutionalSequence": null
       },
       "15m": {
         "pair": "XAUUSD",
         "timeframe": "15m",
-        "updatedAt": "2026-12-06T02:25:57.077Z",
-        "candleCount": 499,
+        "updatedAt": "2026-12-06T02:31:23.250Z",
+        "candleCount": 500,
         "analyzerStatus": "COMPLETED",
         "rejectionStage": null,
         "reason": null,
-        "atr": 0.22513071,
+        "atr": 0.22513643,
         "atrPercent": 0.00005939,
         "minimumATRPercent": 0.00005,
         "rawCandidates": 2,
@@ -63,12 +51,12 @@
       "30m": {
         "pair": "XAUUSD",
         "timeframe": "30m",
-        "updatedAt": "2026-12-06T02:25:57.078Z",
-        "candleCount": 249,
+        "updatedAt": "2026-12-06T02:31:23.252Z",
+        "candleCount": 250,
         "analyzerStatus": "COMPLETED",
         "rejectionStage": null,
         "reason": null,
-        "atr": 0.22683429,
+        "atr": 0.22683357,
         "atrPercent": 0.00005984,
         "minimumATRPercent": 0.00005,
         "rawCandidates": 2,
@@ -91,18 +79,19 @@
       "1H": {
         "pair": "XAUUSD",
         "timeframe": "1H",
-        "updatedAt": "2026-12-06T02:25:57.080Z",
+        "updatedAt": "2026-12-06T02:31:23.253Z",
         "candleCount": 124,
         "analyzerStatus": "COMPLETED",
         "rejectionStage": null,
         "reason": null,
-        "atr": 0.22855429,
-        "atrPercent": 0.0000603,
+        "atr": 0.22756143,
+        "atrPercent": 0.00006003,
         "minimumATRPercent": 0.00005,
-        "rawCandidates": 2,
-        "acceptedPatterns": 2,
-        "returnedPatterns": 2,
+        "rawCandidates": 3,
+        "acceptedPatterns": 3,
+        "returnedPatterns": 3,
         "returnedPatternNames": [
+          "Symmetric Triangle",
           "Rectangle Bottom",
           "Rectangle Top"
         ],
@@ -119,13 +108,13 @@
       "4H": {
         "pair": "XAUUSD",
         "timeframe": "4H",
-        "updatedAt": "2026-12-06T02:25:57.081Z",
+        "updatedAt": "2026-12-06T02:31:23.254Z",
         "candleCount": 30,
         "analyzerStatus": "COMPLETED",
         "rejectionStage": null,
         "reason": null,
-        "atr": 32.09225429,
-        "atrPercent": 0.00846645,
+        "atr": 28.41511857,
+        "atrPercent": 0.00749635,
         "minimumATRPercent": 0.00005,
         "rawCandidates": 5,
         "acceptedPatterns": 5,
@@ -133,9 +122,9 @@
         "returnedPatternNames": [
           "Diamond Bottom",
           "Fair Value Gap (Bullish)",
-          "Bullish Order Block",
           "Double Bottom",
-          "Diamond Top"
+          "Diamond Top",
+          "Bearish Order Block"
         ],
         "institutionalSequence": {
           "stage": "RETEST_IN_PROGRESS",
@@ -144,7 +133,7 @@
           "direction": "SELL",
           "completedStages": 2,
           "missingStages": 3,
-          "conflicts": 1
+          "conflicts": 0
         }
       }
     },
@@ -152,81 +141,79 @@
       "5m": {
         "pair": "GBPJPY",
         "timeframe": "5m",
-        "updatedAt": "2026-12-06T02:25:57.083Z",
+        "updatedAt": "2026-12-06T02:31:23.260Z",
         "candleCount": 1500,
         "analyzerStatus": "COMPLETED",
         "rejectionStage": null,
         "reason": "breakoutSell: 1",
-        "atr": 0.01814071,
-        "atrPercent": 0.00008687,
+        "atr": 0.01328857,
+        "atrPercent": 0.00006364,
         "minimumATRPercent": 0.00005,
         "rawCandidates": 3,
         "acceptedPatterns": 2,
         "returnedPatterns": 2,
         "returnedPatternNames": [
-          "Fair Value Gap (Bullish)",
-          "Rectangle Bottom"
+          "Rectangle Bottom",
+          "Bullish Order Block"
         ],
         "institutionalSequence": {
-          "stage": "SEARCHING_LIQUIDITY",
-          "score": 10,
+          "stage": "RETEST_IN_PROGRESS",
+          "score": 30,
           "valid": false,
-          "direction": "NEUTRAL",
-          "completedStages": 1,
-          "missingStages": 4,
+          "direction": "BUY",
+          "completedStages": 2,
+          "missingStages": 3,
           "conflicts": 0
         }
       },
       "15m": {
         "pair": "GBPJPY",
         "timeframe": "15m",
-        "updatedAt": "2026-12-06T02:25:57.084Z",
-        "candleCount": 499,
+        "updatedAt": "2026-12-06T02:31:23.261Z",
+        "candleCount": 500,
         "analyzerStatus": "COMPLETED",
         "rejectionStage": null,
-        "reason": "breakoutSell: 1",
-        "atr": 0.04305857,
-        "atrPercent": 0.0002062,
+        "reason": "breakoutBuy: 1, breakoutSell: 1",
+        "atr": 0.03310429,
+        "atrPercent": 0.00015855,
         "minimumATRPercent": 0.00005,
-        "rawCandidates": 7,
-        "acceptedPatterns": 6,
-        "returnedPatterns": 5,
+        "rawCandidates": 5,
+        "acceptedPatterns": 3,
+        "returnedPatterns": 3,
         "returnedPatternNames": [
-          "Risk-Adjusted Trend Momentum",
-          "Break of Structure",
-          "Fair Value Gap (Bullish)",
-          "Rectangle Bottom",
-          "Inverse Head and Shoulders"
+          "Diamond Bottom",
+          "Bullish Order Block",
+          "Diamond Top"
         ],
         "institutionalSequence": {
           "stage": "RETEST_IN_PROGRESS",
-          "score": 50,
+          "score": 20,
           "valid": false,
           "direction": "BUY",
-          "completedStages": 3,
-          "missingStages": 2,
-          "conflicts": 2
+          "completedStages": 2,
+          "missingStages": 3,
+          "conflicts": 0
         }
       },
       "30m": {
         "pair": "GBPJPY",
         "timeframe": "30m",
-        "updatedAt": "2026-12-06T02:25:57.084Z",
-        "candleCount": 249,
+        "updatedAt": "2026-12-06T02:31:23.261Z",
+        "candleCount": 250,
         "analyzerStatus": "COMPLETED",
         "rejectionStage": null,
-        "reason": "breakoutSell: 1",
-        "atr": 0.05975214,
-        "atrPercent": 0.00028616,
+        "reason": "breakoutBuy: 1, breakoutSell: 1",
+        "atr": 0.05585857,
+        "atrPercent": 0.00026753,
         "minimumATRPercent": 0.00005,
-        "rawCandidates": 5,
+        "rawCandidates": 6,
         "acceptedPatterns": 4,
         "returnedPatterns": 4,
         "returnedPatternNames": [
-          "Fair Value Gap (Bullish)",
-          "Symmetric Triangle",
-          "Rectangle Bottom",
-          "Inverse Head and Shoulders"
+          "Diamond Bottom",
+          "Double Bottom",
+          "Diamond Top",
+          "Fair Value Gap (Bearish)"
         ],
         "institutionalSequence": {
           "stage": "SEARCHING_LIQUIDITY",
@@ -241,49 +228,50 @@
       "1H": {
         "pair": "GBPJPY",
         "timeframe": "1H",
-        "updatedAt": "2026-12-06T02:25:57.085Z",
+        "updatedAt": "2026-12-06T02:31:23.262Z",
         "candleCount": 124,
         "analyzerStatus": "COMPLETED",
         "rejectionStage": null,
         "reason": "breakoutSell: 1",
-        "atr": 0.09603286,
-        "atrPercent": 0.00045992,
+        "atr": 0.08110857,
+        "atrPercent": 0.00038846,
         "minimumATRPercent": 0.00005,
-        "rawCandidates": 4,
-        "acceptedPatterns": 3,
-        "returnedPatterns": 3,
+        "rawCandidates": 5,
+        "acceptedPatterns": 4,
+        "returnedPatterns": 4,
         "returnedPatternNames": [
           "Bullish Engulfing",
           "Rectangle Bottom",
-          "Symmetric Triangle"
+          "Symmetric Triangle",
+          "Bearish Order Block"
         ],
         "institutionalSequence": {
-          "stage": "SEARCHING_LIQUIDITY",
+          "stage": "RETEST_IN_PROGRESS",
           "score": 20,
           "valid": false,
           "direction": "SELL",
-          "completedStages": 1,
-          "missingStages": 4,
+          "completedStages": 2,
+          "missingStages": 3,
           "conflicts": 0
         }
       },
       "4H": {
         "pair": "GBPJPY",
         "timeframe": "4H",
-        "updatedAt": "2026-12-06T02:25:57.085Z",
+        "updatedAt": "2026-12-06T02:31:23.263Z",
         "candleCount": 30,
         "analyzerStatus": "COMPLETED",
         "rejectionStage": null,
         "reason": "breakoutBuy: 1, breakoutSell: 1",
-        "atr": 0.37060214,
-        "atrPercent": 0.00177539,
+        "atr": 0.33171214,
+        "atrPercent": 0.00158892,
         "minimumATRPercent": 0.00005,
         "rawCandidates": 4,
         "acceptedPatterns": 2,
         "returnedPatterns": 2,
         "returnedPatternNames": [
-          "Bearish Order Block",
-          "Fair Value Gap (Bullish)"
+          "Fair Value Gap (Bullish)",
+          "Bearish Order Block"
         ],
         "institutionalSequence": {
           "stage": "RETEST_IN_PROGRESS",
