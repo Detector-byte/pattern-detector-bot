@@ -1,17 +1,17 @@
 {
   "version": "6.0.0",
-  "updatedAt": "2026-12-10T16:26:34.035Z",
+  "updatedAt": "2026-12-10T16:31:41.920Z",
   "distributions": {
     "aiScore": {
       "0-59": 0,
       "60-69": 0,
-      "70-79": 36,
+      "70-79": 37,
       "80-89": 0,
       "90-100": 0
     },
     "confidence": {
       "0-59": 0,
-      "60-69": 22,
+      "60-69": 23,
       "70-79": 13,
       "80-89": 1,
       "90-100": 0
@@ -28,7 +28,7 @@
         "averageRiskReward": 1.7
       },
       "INTRADAY": {
-        "total": 24,
+        "total": 25,
         "wins": 6,
         "losses": 8,
         "expired": 10,
@@ -46,7 +46,7 @@
     },
     "pair": {
       "XAUUSD": {
-        "total": 24,
+        "total": 25,
         "wins": 6,
         "losses": 9,
         "expired": 9,
@@ -96,7 +96,7 @@
         "averageRiskReward": 1.5
       },
       "EXPANSION": {
-        "total": 4,
+        "total": 5,
         "wins": 0,
         "losses": 3,
         "expired": 1,
@@ -114,12 +114,12 @@
         "averageRiskReward": 1.64
       },
       "NEWYORK": {
-        "total": 9,
+        "total": 10,
         "wins": 1,
         "losses": 1,
         "expired": 7,
         "winRate": 50,
-        "averageRiskReward": 1.61
+        "averageRiskReward": 1.6
       },
       "OFF_HOURS": {
         "total": 3,
@@ -202,22 +202,30 @@
         "expired": 4,
         "winRate": 0,
         "averageRiskReward": 1.5
+      },
+      "Liquidity Sweep (Buy-Side)": {
+        "total": 1,
+        "wins": 0,
+        "losses": 0,
+        "expired": 0,
+        "winRate": 0,
+        "averageRiskReward": 1.5
       }
     },
     "learningGrowth": "improving"
   },
   "health": {
     "status": "ONLINE",
-    "signalsGenerated": 0,
-    "averageConfidence": 0,
-    "averageAIScore": 0,
+    "signalsGenerated": 1,
+    "averageConfidence": 67.2,
+    "averageAIScore": 70.1,
     "recentWinRate": 36.8,
-    "openSignals": 0,
+    "openSignals": 1,
     "blacklistedPatterns": 0,
-    "fetchDurationMs": 238,
-    "analysisDurationMs": 28,
-    "learningDurationMs": 15,
-    "saveDurationMs": 15,
-    "totalRuntimeMs": 304
+    "fetchDurationMs": 230,
+    "analysisDurationMs": 30,
+    "learningDurationMs": 11,
+    "saveDurationMs": 10,
+    "totalRuntimeMs": 290
   }
 }

@@ -1,23 +1,68 @@
 {
   "version": "6.0.0",
-  "generatedAt": "2026-12-10T16:26:34.035Z",
+  "generatedAt": "2026-12-10T16:31:41.920Z",
   "period": {
-    "start": "2026-12-03T16:26:34.035Z",
-    "end": "2026-12-10T16:26:34.035Z"
+    "start": "2026-12-03T16:31:41.920Z",
+    "end": "2026-12-10T16:31:41.920Z"
   },
   "metrics": {
-    "totalSignals": 0,
+    "totalSignals": 1,
     "resolvedSignals": 0,
     "overallWinRate": 0,
-    "averageRiskReward": 0,
-    "patternAccuracy": {},
-    "pairAccuracy": {},
-    "timeframeAccuracy": {},
-    "sessionAccuracy": {},
-    "marketRegimeAccuracy": {},
+    "averageRiskReward": 1.5,
+    "patternAccuracy": {
+      "Liquidity Sweep (Buy-Side)": {
+        "total": 1,
+        "wins": 0,
+        "losses": 0,
+        "expired": 0,
+        "winRate": 0,
+        "averageRiskReward": 1.5
+      }
+    },
+    "pairAccuracy": {
+      "XAUUSD": {
+        "total": 1,
+        "wins": 0,
+        "losses": 0,
+        "expired": 0,
+        "winRate": 0,
+        "averageRiskReward": 1.5
+      }
+    },
+    "timeframeAccuracy": {
+      "4H": {
+        "total": 1,
+        "wins": 0,
+        "losses": 0,
+        "expired": 0,
+        "winRate": 0,
+        "averageRiskReward": 1.5
+      }
+    },
+    "sessionAccuracy": {
+      "NEWYORK": {
+        "total": 1,
+        "wins": 0,
+        "losses": 0,
+        "expired": 0,
+        "winRate": 0,
+        "averageRiskReward": 1.5
+      }
+    },
+    "marketRegimeAccuracy": {
+      "EXPANSION": {
+        "total": 1,
+        "wins": 0,
+        "losses": 0,
+        "expired": 0,
+        "winRate": 0,
+        "averageRiskReward": 1.5
+      }
+    },
     "learningProgress": "improving",
-    "bestPattern": null,
-    "worstPattern": null,
+    "bestPattern": "Liquidity Sweep (Buy-Side)",
+    "worstPattern": "Liquidity Sweep (Buy-Side)",
     "mostImprovedPattern": null,
     "blacklistedPatterns": [],
     "optimizationSuggestions": []

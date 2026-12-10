@@ -1,17 +1,39 @@
 {
   "version": "6.0.0",
-  "updatedAt": "2026-12-10T16:26:34.037Z",
-  "lastRun": "2026-12-10T16:26:34.037Z",
-  "publishedSignalId": null,
+  "updatedAt": "2026-12-10T16:31:41.922Z",
+  "lastRun": "2026-12-10T16:31:41.922Z",
+  "publishedSignalId": "XAUUSD_4H_LIQUIDITYSWEEPBUYSIDE_20261210",
   "portfolio": {
-    "openTrades": 0,
+    "openTrades": 1,
     "limits": {
       "maxOpenTrades": 4,
       "maxPairOpenTrades": 2,
       "maxJPYExposure": 2
     }
   },
-  "marketStates": {},
-  "strategyPriorities": {},
+  "marketStates": {
+    "XAUUSD_4H": {
+      "state": "EXPANSION",
+      "confidence": 82,
+      "features": {
+        "baseRegime": "RANGING",
+        "directionalMove": -0.01447,
+        "rangeRatio": 1.96,
+        "bodyRatio": 0.37,
+        "volumeRatio": 1,
+        "breakout": false
+      }
+    }
+  },
+  "strategyPriorities": {
+    "XAUUSD_4H": {
+      "primary": "INTRADAY",
+      "scores": {
+        "INTRADAY": 65,
+        "SCALPING": 60,
+        "SWING": 50
+      }
+    }
+  },
   "optimizerRecommendations": []
 }
