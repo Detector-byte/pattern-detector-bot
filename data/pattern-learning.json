@@ -10960,7 +10960,7 @@
         "patternBlacklisted": false,
         "reason": "Confidence passed"
       },
-      "status": "ACTIVE",
+      "status": "WIN",
       "description": "Pattern detected with confirmed signal.",
       "psychology": "Pattern detected with confirmed signal.",
       "timeframeContext": {
@@ -11011,7 +11011,7 @@
       },
       "createdAt": "2026-12-10T16:31:41.896Z",
       "expiresAt": "2026-12-11T16:31:41.890Z",
-      "outcome": null,
+      "outcome": "WIN",
       "takeProfit": 3663.54862,
       "finalAIConfidence": 67.2,
       "aiScore": 70.1,
@@ -11223,7 +11223,14 @@
       "initialStopLoss": 3783.72837,
       "lastUpdated": "2026-12-10T16:31:41.897Z",
       "refreshCount": 1,
-      "addedAt": "2026-12-10T16:31:41.898Z"
+      "addedAt": "2026-12-10T16:31:41.898Z",
+      "resolvedAt": "2026-12-11T05:26:41.885Z",
+      "realizedR": 1.5,
+      "exitPrice": 3663.54862,
+      "exitReason": "TAKE_PROFIT_1",
+      "strategy": "INTRADAY",
+      "strategyModel": null,
+      "strategyEvidence": null
     }
   ],
   "stats": {
@@ -11250,7 +11257,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing_GBPJPY_30m": {
       "total": 6,
@@ -11270,12 +11277,12 @@
       "grossProfitR": 1.494,
       "grossLossR": 1,
       "expectancyR": 0.247,
-      "weightedRealizedR": 0.1959,
+      "weightedRealizedR": 0.1958,
       "edgeWeight": 0.8051,
       "decayedExpectancyR": 0.2432,
       "profitFactor": 1.494,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Risk-Adjusted Trend Momentum_GBPJPY_15m": {
       "total": 2,
@@ -11300,7 +11307,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Risk-Adjusted Trend Momentum_GBPJPY_1H": {
       "total": 3,
@@ -11325,7 +11332,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Risk-Adjusted Trend Momentum_XAUUSD_15m": {
       "total": 1,
@@ -11350,7 +11357,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bearish Engulfing_XAUUSD_15m": {
       "total": 1,
@@ -11375,7 +11382,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block_XAUUSD_1H": {
       "total": 2,
@@ -11425,7 +11432,7 @@
       "decayedExpectancyR": 0.2264,
       "profitFactor": 1.5,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Liquidity Sweep (Sell-Side)_XAUUSD_30m": {
       "total": 1,
@@ -11450,7 +11457,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Break of Structure_XAUUSD_1H": {
       "total": 6,
@@ -11461,7 +11468,7 @@
       "winRate": 66.67,
       "decayedWins": 1.8372,
       "decayedLosses": 0.9562,
-      "decayedTotal": 2.7935,
+      "decayedTotal": 2.7934,
       "decayedWinRate": 65.77,
       "trend": "stable",
       "averageConfidence": 80.67,
@@ -11470,12 +11477,12 @@
       "grossProfitR": 6,
       "grossLossR": 2,
       "expectancyR": 0.6667,
-      "weightedRealizedR": 1.7997,
-      "edgeWeight": 2.7935,
+      "weightedRealizedR": 1.7996,
+      "edgeWeight": 2.7934,
       "decayedExpectancyR": 0.6442,
       "profitFactor": 3,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure_XAUUSD_5m": {
       "total": 1,
@@ -11600,7 +11607,7 @@
       "decayedExpectancyR": 0.2476,
       "profitFactor": 1.5,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Bearish Order Block_GBPJPY_15m": {
       "total": 1,
@@ -11685,8 +11692,8 @@
       "accuracy": 0,
       "winRate": 0,
       "decayedWins": 0,
-      "decayedLosses": 0.869,
-      "decayedTotal": 0.869,
+      "decayedLosses": 0.8689,
+      "decayedTotal": 0.8689,
       "decayedWinRate": 0,
       "trend": "stable",
       "averageConfidence": 74,
@@ -11695,37 +11702,37 @@
       "grossProfitR": 0,
       "grossLossR": 1,
       "expectancyR": -1,
-      "weightedRealizedR": -0.869,
-      "edgeWeight": 0.869,
+      "weightedRealizedR": -0.8689,
+      "edgeWeight": 0.8689,
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Liquidity Sweep (Buy-Side)_XAUUSD_4H": {
       "total": 1,
-      "resolved": 0,
-      "wins": 0,
+      "resolved": 1,
+      "wins": 1,
       "losses": 0,
-      "accuracy": 60,
-      "winRate": 60,
-      "decayedWins": 0,
+      "accuracy": 100,
+      "winRate": 100,
+      "decayedWins": 1,
       "decayedLosses": 0,
-      "decayedTotal": 0,
-      "decayedWinRate": 60,
+      "decayedTotal": 1,
+      "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 76,
-      "edgeSamples": 0,
-      "totalRealizedR": 0,
-      "grossProfitR": 0,
+      "edgeSamples": 1,
+      "totalRealizedR": 1.5,
+      "grossProfitR": 1.5,
       "grossLossR": 0,
-      "expectancyR": 0,
-      "weightedRealizedR": 0,
-      "edgeWeight": 0,
-      "decayedExpectancyR": 0,
-      "profitFactor": 0,
-      "profitFactorInfinite": false,
-      "lastUpdated": null
+      "expectancyR": 1.5,
+      "weightedRealizedR": 1.5,
+      "edgeWeight": 1,
+      "decayedExpectancyR": 1.5,
+      "profitFactor": null,
+      "profitFactorInfinite": true,
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     }
   },
   "patternStats": {
@@ -11738,7 +11745,7 @@
       "winRate": 33.33,
       "decayedWins": 0.4014,
       "decayedLosses": 0.796,
-      "decayedTotal": 1.1974,
+      "decayedTotal": 1.1973,
       "decayedWinRate": 33.52,
       "trend": "stable",
       "averageConfidence": 79,
@@ -11747,12 +11754,12 @@
       "grossProfitR": 1.494,
       "grossLossR": 2,
       "expectancyR": -0.1687,
-      "weightedRealizedR": -0.1964,
-      "edgeWeight": 1.1974,
+      "weightedRealizedR": -0.1963,
+      "edgeWeight": 1.1973,
       "decayedExpectancyR": -0.164,
       "profitFactor": 0.747,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Risk-Adjusted Trend Momentum": {
       "total": 6,
@@ -11777,7 +11784,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bearish Engulfing": {
       "total": 1,
@@ -11802,7 +11809,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block": {
       "total": 3,
@@ -11852,7 +11859,7 @@
       "decayedExpectancyR": -0.1781,
       "profitFactor": 0.75,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Break of Structure": {
       "total": 10,
@@ -11861,9 +11868,9 @@
       "losses": 3,
       "accuracy": 62.5,
       "winRate": 62.5,
-      "decayedWins": 2.2928,
+      "decayedWins": 2.2927,
       "decayedLosses": 1.4135,
-      "decayedTotal": 3.7063,
+      "decayedTotal": 3.7062,
       "decayedWinRate": 61.86,
       "trend": "stable",
       "averageConfidence": 77.4,
@@ -11872,12 +11879,12 @@
       "grossProfitR": 7.5,
       "grossLossR": 3,
       "expectancyR": 0.5625,
-      "weightedRealizedR": 2.0257,
-      "edgeWeight": 3.7063,
+      "weightedRealizedR": 2.0256,
+      "edgeWeight": 3.7062,
       "decayedExpectancyR": 0.5465,
       "profitFactor": 2.5,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Bearish Order Block": {
       "total": 5,
@@ -11887,8 +11894,8 @@
       "accuracy": 0,
       "winRate": 0,
       "decayedWins": 0,
-      "decayedLosses": 0.869,
-      "decayedTotal": 0.869,
+      "decayedLosses": 0.8689,
+      "decayedTotal": 0.8689,
       "decayedWinRate": 0,
       "trend": "stable",
       "averageConfidence": 73.6,
@@ -11897,64 +11904,64 @@
       "grossProfitR": 0,
       "grossLossR": 1,
       "expectancyR": -1,
-      "weightedRealizedR": -0.869,
-      "edgeWeight": 0.869,
+      "weightedRealizedR": -0.8689,
+      "edgeWeight": 0.8689,
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Liquidity Sweep (Buy-Side)": {
       "total": 1,
-      "resolved": 0,
-      "wins": 0,
+      "resolved": 1,
+      "wins": 1,
       "losses": 0,
-      "accuracy": 60,
-      "winRate": 60,
-      "decayedWins": 0,
+      "accuracy": 100,
+      "winRate": 100,
+      "decayedWins": 1,
       "decayedLosses": 0,
-      "decayedTotal": 0,
-      "decayedWinRate": 60,
+      "decayedTotal": 1,
+      "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 76,
-      "edgeSamples": 0,
-      "totalRealizedR": 0,
-      "grossProfitR": 0,
+      "edgeSamples": 1,
+      "totalRealizedR": 1.5,
+      "grossProfitR": 1.5,
       "grossLossR": 0,
-      "expectancyR": 0,
-      "weightedRealizedR": 0,
-      "edgeWeight": 0,
-      "decayedExpectancyR": 0,
-      "profitFactor": 0,
-      "profitFactorInfinite": false,
-      "lastUpdated": null
+      "expectancyR": 1.5,
+      "weightedRealizedR": 1.5,
+      "edgeWeight": 1,
+      "decayedExpectancyR": 1.5,
+      "profitFactor": null,
+      "profitFactorInfinite": true,
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     }
   },
   "pairStats": {
     "XAUUSD": {
       "total": 25,
-      "resolved": 15,
-      "wins": 6,
+      "resolved": 16,
+      "wins": 7,
       "losses": 9,
-      "accuracy": 40,
-      "winRate": 40,
-      "decayedWins": 2.7131,
-      "decayedLosses": 4.3275,
-      "decayedTotal": 7.0405,
-      "decayedWinRate": 38.54,
+      "accuracy": 43.75,
+      "winRate": 43.75,
+      "decayedWins": 3.713,
+      "decayedLosses": 4.3273,
+      "decayedTotal": 8.0403,
+      "decayedWinRate": 46.18,
       "trend": "stable",
       "averageConfidence": 75.8,
-      "edgeSamples": 15,
-      "totalRealizedR": 0,
-      "grossProfitR": 9,
+      "edgeSamples": 16,
+      "totalRealizedR": 1.5,
+      "grossProfitR": 10.5,
       "grossLossR": 9,
-      "expectancyR": 0,
-      "weightedRealizedR": -0.2578,
-      "edgeWeight": 7.0405,
-      "decayedExpectancyR": -0.0366,
-      "profitFactor": 1,
+      "expectancyR": 0.0938,
+      "weightedRealizedR": 1.2422,
+      "edgeWeight": 8.0403,
+      "decayedExpectancyR": 0.1545,
+      "profitFactor": 1.1667,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "GBPJPY": {
       "total": 12,
@@ -11965,7 +11972,7 @@
       "winRate": 25,
       "decayedWins": 0.4014,
       "decayedLosses": 1.2005,
-      "decayedTotal": 1.6019,
+      "decayedTotal": 1.6018,
       "decayedWinRate": 25.06,
       "trend": "stable",
       "averageConfidence": 76.25,
@@ -11974,12 +11981,12 @@
       "grossProfitR": 1.494,
       "grossLossR": 3,
       "expectancyR": -0.3765,
-      "weightedRealizedR": -0.6009,
-      "edgeWeight": 1.6019,
+      "weightedRealizedR": -0.6008,
+      "edgeWeight": 1.6018,
       "decayedExpectancyR": -0.3751,
       "profitFactor": 0.498,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     }
   },
   "timeframeStats": {
@@ -12006,7 +12013,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "30m": {
       "total": 11,
@@ -12016,8 +12023,8 @@
       "accuracy": 33.33,
       "winRate": 33.33,
       "decayedWins": 0.8569,
-      "decayedLosses": 2.1518,
-      "decayedTotal": 3.0087,
+      "decayedLosses": 2.1517,
+      "decayedTotal": 3.0086,
       "decayedWinRate": 28.48,
       "trend": "stable",
       "averageConfidence": 77.27,
@@ -12027,11 +12034,11 @@
       "grossLossR": 4,
       "expectancyR": -0.1677,
       "weightedRealizedR": -0.8688,
-      "edgeWeight": 3.0087,
+      "edgeWeight": 3.0086,
       "decayedExpectancyR": -0.2888,
       "profitFactor": 0.7485,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "15m": {
       "total": 7,
@@ -12056,7 +12063,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "1H": {
       "total": 15,
@@ -12067,7 +12074,7 @@
       "winRate": 55.56,
       "decayedWins": 2.2575,
       "decayedLosses": 1.7936,
-      "decayedTotal": 4.0512,
+      "decayedTotal": 4.0511,
       "decayedWinRate": 55.73,
       "trend": "stable",
       "averageConfidence": 77.27,
@@ -12076,64 +12083,64 @@
       "grossProfitR": 7.5,
       "grossLossR": 4,
       "expectancyR": 0.3889,
-      "weightedRealizedR": 1.5927,
-      "edgeWeight": 4.0512,
+      "weightedRealizedR": 1.5926,
+      "edgeWeight": 4.0511,
       "decayedExpectancyR": 0.3931,
       "profitFactor": 1.875,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "4H": {
       "total": 1,
-      "resolved": 0,
-      "wins": 0,
+      "resolved": 1,
+      "wins": 1,
       "losses": 0,
-      "accuracy": 60,
-      "winRate": 60,
-      "decayedWins": 0,
+      "accuracy": 100,
+      "winRate": 100,
+      "decayedWins": 1,
       "decayedLosses": 0,
-      "decayedTotal": 0,
-      "decayedWinRate": 60,
+      "decayedTotal": 1,
+      "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 76,
-      "edgeSamples": 0,
-      "totalRealizedR": 0,
-      "grossProfitR": 0,
+      "edgeSamples": 1,
+      "totalRealizedR": 1.5,
+      "grossProfitR": 1.5,
       "grossLossR": 0,
-      "expectancyR": 0,
-      "weightedRealizedR": 0,
-      "edgeWeight": 0,
-      "decayedExpectancyR": 0,
-      "profitFactor": 0,
-      "profitFactorInfinite": false,
-      "lastUpdated": null
+      "expectancyR": 1.5,
+      "weightedRealizedR": 1.5,
+      "edgeWeight": 1,
+      "decayedExpectancyR": 1.5,
+      "profitFactor": null,
+      "profitFactorInfinite": true,
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     }
   },
   "regimeStats": {
     "RANGING": {
       "total": 32,
-      "resolved": 17,
-      "wins": 5,
+      "resolved": 18,
+      "wins": 6,
       "losses": 12,
-      "accuracy": 29.41,
-      "winRate": 29.41,
-      "decayedWins": 2.1843,
-      "decayedLosses": 5.5279,
-      "decayedTotal": 7.7123,
-      "decayedWinRate": 28.32,
+      "accuracy": 33.33,
+      "winRate": 33.33,
+      "decayedWins": 3.1842,
+      "decayedLosses": 5.5278,
+      "decayedTotal": 8.712,
+      "decayedWinRate": 36.55,
       "trend": "stable",
       "averageConfidence": 75.84,
-      "edgeSamples": 17,
-      "totalRealizedR": -4.506,
-      "grossProfitR": 7.494,
+      "edgeSamples": 18,
+      "totalRealizedR": -3.006,
+      "grossProfitR": 8.994,
       "grossLossR": 12,
-      "expectancyR": -0.2651,
-      "weightedRealizedR": -2.2539,
-      "edgeWeight": 7.7123,
-      "decayedExpectancyR": -0.2922,
-      "profitFactor": 0.6245,
+      "expectancyR": -0.167,
+      "weightedRealizedR": -0.7538,
+      "edgeWeight": 8.712,
+      "decayedExpectancyR": -0.0865,
+      "profitFactor": 0.7495,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "BULLISH_TREND": {
       "total": 2,
@@ -12158,7 +12165,7 @@
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "BEARISH_TREND": {
       "total": 3,
@@ -12167,9 +12174,9 @@
       "losses": 0,
       "accuracy": 100,
       "winRate": 100,
-      "decayedWins": 0.4625,
+      "decayedWins": 0.4624,
       "decayedLosses": 0,
-      "decayedTotal": 0.4625,
+      "decayedTotal": 0.4624,
       "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 75,
@@ -12179,11 +12186,11 @@
       "grossLossR": 0,
       "expectancyR": 1.5,
       "weightedRealizedR": 0.6937,
-      "edgeWeight": 0.4625,
+      "edgeWeight": 0.4624,
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     }
   },
   "contextEdgeStats": {
@@ -12210,7 +12217,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::GBPJPY::30m::RANGING::LONDON_NY_OVERLAP": {
       "total": 2,
@@ -12235,7 +12242,7 @@
       "decayedExpectancyR": 1.494,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Risk-Adjusted Trend Momentum::GBPJPY::15m::RANGING::NEWYORK": {
       "total": 2,
@@ -12260,7 +12267,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::GBPJPY::30m::RANGING::NEWYORK": {
       "total": 2,
@@ -12360,7 +12367,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Risk-Adjusted Trend Momentum::GBPJPY::1H::RANGING::LONDON": {
       "total": 1,
@@ -12385,7 +12392,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bearish Engulfing::XAUUSD::15m::RANGING::LONDON": {
       "total": 1,
@@ -12410,7 +12417,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::GBPJPY::30m::RANGING::ASIAN": {
       "total": 1,
@@ -12460,7 +12467,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block::XAUUSD::1H::BULLISH_TREND::ASIAN": {
       "total": 1,
@@ -12505,12 +12512,12 @@
       "grossProfitR": 1.5,
       "grossLossR": 0,
       "expectancyR": 1.5,
-      "weightedRealizedR": 0.6305,
+      "weightedRealizedR": 0.6304,
       "edgeWeight": 0.4203,
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Liquidity Sweep (Sell-Side)::XAUUSD::30m::RANGING::ASIAN": {
       "total": 1,
@@ -12535,7 +12542,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block::XAUUSD::1H::RANGING::LONDON_NY_OVERLAP": {
       "total": 1,
@@ -12610,7 +12617,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Break of Structure::XAUUSD::1H::RANGING::NEWYORK": {
       "total": 1,
@@ -12635,7 +12642,7 @@
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Break of Structure::XAUUSD::5m::RANGING::NEWYORK": {
       "total": 1,
@@ -12760,7 +12767,7 @@
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Break of Structure::XAUUSD::30m::RANGING::LONDON_NY_OVERLAP": {
       "total": 1,
@@ -12785,7 +12792,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure::XAUUSD::1H::RANGING::LONDON": {
       "total": 3,
@@ -12796,7 +12803,7 @@
       "winRate": 33.33,
       "decayedWins": 0.4599,
       "decayedLosses": 0.9562,
-      "decayedTotal": 1.4162,
+      "decayedTotal": 1.4161,
       "decayedWinRate": 32.48,
       "trend": "stable",
       "averageConfidence": 81.33,
@@ -12806,11 +12813,11 @@
       "grossLossR": 2,
       "expectancyR": -0.1667,
       "weightedRealizedR": -0.2663,
-      "edgeWeight": 1.4162,
+      "edgeWeight": 1.4161,
       "decayedExpectancyR": -0.188,
       "profitFactor": 0.75,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure::XAUUSD::1H::BEARISH_TREND::ASIAN": {
       "total": 1,
@@ -12819,9 +12826,9 @@
       "losses": 0,
       "accuracy": 100,
       "winRate": 100,
-      "decayedWins": 0.4625,
+      "decayedWins": 0.4624,
       "decayedLosses": 0,
-      "decayedTotal": 0.4625,
+      "decayedTotal": 0.4624,
       "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 83,
@@ -12831,11 +12838,11 @@
       "grossLossR": 0,
       "expectancyR": 1.5,
       "weightedRealizedR": 0.6937,
-      "edgeWeight": 0.4625,
+      "edgeWeight": 0.4624,
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Bearish Order Block::GBPJPY::15m::RANGING::NEWYORK": {
       "total": 1,
@@ -12885,7 +12892,7 @@
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Bullish Order Block::XAUUSD::30m::RANGING::ASIAN": {
       "total": 1,
@@ -12945,8 +12952,8 @@
       "accuracy": 0,
       "winRate": 0,
       "decayedWins": 0,
-      "decayedLosses": 0.869,
-      "decayedTotal": 0.869,
+      "decayedLosses": 0.8689,
+      "decayedTotal": 0.8689,
       "decayedWinRate": 0,
       "trend": "stable",
       "averageConfidence": 74,
@@ -12955,37 +12962,37 @@
       "grossProfitR": 0,
       "grossLossR": 1,
       "expectancyR": -1,
-      "weightedRealizedR": -0.869,
-      "edgeWeight": 0.869,
+      "weightedRealizedR": -0.8689,
+      "edgeWeight": 0.8689,
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Liquidity Sweep (Buy-Side)::XAUUSD::4H::RANGING::NEWYORK": {
       "total": 1,
-      "resolved": 0,
-      "wins": 0,
+      "resolved": 1,
+      "wins": 1,
       "losses": 0,
-      "accuracy": 60,
-      "winRate": 60,
-      "decayedWins": 0,
+      "accuracy": 100,
+      "winRate": 100,
+      "decayedWins": 1,
       "decayedLosses": 0,
-      "decayedTotal": 0,
-      "decayedWinRate": 60,
+      "decayedTotal": 1,
+      "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 76,
-      "edgeSamples": 0,
-      "totalRealizedR": 0,
-      "grossProfitR": 0,
+      "edgeSamples": 1,
+      "totalRealizedR": 1.5,
+      "grossProfitR": 1.5,
       "grossLossR": 0,
-      "expectancyR": 0,
-      "weightedRealizedR": 0,
-      "edgeWeight": 0,
-      "decayedExpectancyR": 0,
-      "profitFactor": 0,
-      "profitFactorInfinite": false,
-      "lastUpdated": null
+      "expectancyR": 1.5,
+      "weightedRealizedR": 1.5,
+      "edgeWeight": 1,
+      "decayedExpectancyR": 1.5,
+      "profitFactor": null,
+      "profitFactorInfinite": true,
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     }
   },
   "patternRegimeStats": {
@@ -12998,7 +13005,7 @@
       "winRate": 33.33,
       "decayedWins": 0.4014,
       "decayedLosses": 0.796,
-      "decayedTotal": 1.1974,
+      "decayedTotal": 1.1973,
       "decayedWinRate": 33.52,
       "trend": "stable",
       "averageConfidence": 79,
@@ -13007,12 +13014,12 @@
       "grossProfitR": 1.494,
       "grossLossR": 2,
       "expectancyR": -0.1687,
-      "weightedRealizedR": -0.1964,
-      "edgeWeight": 1.1974,
+      "weightedRealizedR": -0.1963,
+      "edgeWeight": 1.1973,
       "decayedExpectancyR": -0.164,
       "profitFactor": 0.747,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Risk-Adjusted Trend Momentum::RANGING": {
       "total": 6,
@@ -13037,7 +13044,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bearish Engulfing::RANGING": {
       "total": 1,
@@ -13062,7 +13069,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block::BULLISH_TREND": {
       "total": 1,
@@ -13112,7 +13119,7 @@
       "decayedExpectancyR": -0.1781,
       "profitFactor": 0.75,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block::RANGING": {
       "total": 2,
@@ -13148,7 +13155,7 @@
       "winRate": 50,
       "decayedWins": 1.3626,
       "decayedLosses": 1.4135,
-      "decayedTotal": 2.7762,
+      "decayedTotal": 2.7761,
       "decayedWinRate": 49.08,
       "trend": "stable",
       "averageConfidence": 77,
@@ -13157,12 +13164,12 @@
       "grossProfitR": 4.5,
       "grossLossR": 3,
       "expectancyR": 0.25,
-      "weightedRealizedR": 0.6305,
-      "edgeWeight": 2.7762,
+      "weightedRealizedR": 0.6304,
+      "edgeWeight": 2.7761,
       "decayedExpectancyR": 0.2271,
       "profitFactor": 1.5,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure::BEARISH_TREND": {
       "total": 2,
@@ -13171,9 +13178,9 @@
       "losses": 0,
       "accuracy": 100,
       "winRate": 100,
-      "decayedWins": 0.4625,
+      "decayedWins": 0.4624,
       "decayedLosses": 0,
-      "decayedTotal": 0.4625,
+      "decayedTotal": 0.4624,
       "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 75.5,
@@ -13183,11 +13190,11 @@
       "grossLossR": 0,
       "expectancyR": 1.5,
       "weightedRealizedR": 0.6937,
-      "edgeWeight": 0.4625,
+      "edgeWeight": 0.4624,
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Bearish Order Block::BEARISH_TREND": {
       "total": 1,
@@ -13222,8 +13229,8 @@
       "accuracy": 0,
       "winRate": 0,
       "decayedWins": 0,
-      "decayedLosses": 0.869,
-      "decayedTotal": 0.869,
+      "decayedLosses": 0.8689,
+      "decayedTotal": 0.8689,
       "decayedWinRate": 0,
       "trend": "stable",
       "averageConfidence": 73.5,
@@ -13232,12 +13239,12 @@
       "grossProfitR": 0,
       "grossLossR": 1,
       "expectancyR": -1,
-      "weightedRealizedR": -0.869,
-      "edgeWeight": 0.869,
+      "weightedRealizedR": -0.8689,
+      "edgeWeight": 0.8689,
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure::BULLISH_TREND": {
       "total": 1,
@@ -13262,32 +13269,32 @@
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Liquidity Sweep (Buy-Side)::RANGING": {
       "total": 1,
-      "resolved": 0,
-      "wins": 0,
+      "resolved": 1,
+      "wins": 1,
       "losses": 0,
-      "accuracy": 60,
-      "winRate": 60,
-      "decayedWins": 0,
+      "accuracy": 100,
+      "winRate": 100,
+      "decayedWins": 1,
       "decayedLosses": 0,
-      "decayedTotal": 0,
-      "decayedWinRate": 60,
+      "decayedTotal": 1,
+      "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 76,
-      "edgeSamples": 0,
-      "totalRealizedR": 0,
-      "grossProfitR": 0,
+      "edgeSamples": 1,
+      "totalRealizedR": 1.5,
+      "grossProfitR": 1.5,
       "grossLossR": 0,
-      "expectancyR": 0,
-      "weightedRealizedR": 0,
-      "edgeWeight": 0,
-      "decayedExpectancyR": 0,
-      "profitFactor": 0,
-      "profitFactorInfinite": false,
-      "lastUpdated": null
+      "expectancyR": 1.5,
+      "weightedRealizedR": 1.5,
+      "edgeWeight": 1,
+      "decayedExpectancyR": 1.5,
+      "profitFactor": null,
+      "profitFactorInfinite": true,
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     }
   },
   "patternSessionStats": {
@@ -13300,7 +13307,7 @@
       "winRate": 50,
       "decayedWins": 0.4014,
       "decayedLosses": 0.3922,
-      "decayedTotal": 0.7936,
+      "decayedTotal": 0.7935,
       "decayedWinRate": 50.58,
       "trend": "stable",
       "averageConfidence": 74.67,
@@ -13310,11 +13317,11 @@
       "grossLossR": 1,
       "expectancyR": 0.247,
       "weightedRealizedR": 0.2074,
-      "edgeWeight": 0.7936,
+      "edgeWeight": 0.7935,
       "decayedExpectancyR": 0.2614,
       "profitFactor": 1.494,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Risk-Adjusted Trend Momentum::NEWYORK": {
       "total": 2,
@@ -13339,7 +13346,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::NEWYORK": {
       "total": 2,
@@ -13414,7 +13421,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Risk-Adjusted Trend Momentum::LONDON": {
       "total": 1,
@@ -13439,7 +13446,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bearish Engulfing::LONDON": {
       "total": 1,
@@ -13464,7 +13471,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::ASIAN": {
       "total": 1,
@@ -13514,7 +13521,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block::ASIAN": {
       "total": 2,
@@ -13559,12 +13566,12 @@
       "grossProfitR": 1.5,
       "grossLossR": 0,
       "expectancyR": 1.5,
-      "weightedRealizedR": 0.6305,
+      "weightedRealizedR": 0.6304,
       "edgeWeight": 0.4203,
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Liquidity Sweep (Sell-Side)::ASIAN": {
       "total": 2,
@@ -13589,7 +13596,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block::LONDON_NY_OVERLAP": {
       "total": 1,
@@ -13639,7 +13646,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Break of Structure::NEWYORK": {
       "total": 3,
@@ -13664,7 +13671,7 @@
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bearish Order Block::LONDON": {
       "total": 1,
@@ -13734,12 +13741,12 @@
       "grossProfitR": 3,
       "grossLossR": 0,
       "expectancyR": 1.5,
-      "weightedRealizedR": 1.377,
+      "weightedRealizedR": 1.3769,
       "edgeWeight": 0.918,
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure::LONDON_NY_OVERLAP": {
       "total": 2,
@@ -13764,7 +13771,7 @@
       "decayedExpectancyR": 0.264,
       "profitFactor": 1.5,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure::LONDON": {
       "total": 3,
@@ -13775,7 +13782,7 @@
       "winRate": 33.33,
       "decayedWins": 0.4599,
       "decayedLosses": 0.9562,
-      "decayedTotal": 1.4162,
+      "decayedTotal": 1.4161,
       "decayedWinRate": 32.48,
       "trend": "stable",
       "averageConfidence": 81.33,
@@ -13785,11 +13792,11 @@
       "grossLossR": 2,
       "expectancyR": -0.1667,
       "weightedRealizedR": -0.2663,
-      "edgeWeight": 1.4162,
+      "edgeWeight": 1.4161,
       "decayedExpectancyR": -0.188,
       "profitFactor": 0.75,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Bearish Order Block::OFF_HOURS": {
       "total": 2,
@@ -13799,8 +13806,8 @@
       "accuracy": 0,
       "winRate": 0,
       "decayedWins": 0,
-      "decayedLosses": 0.869,
-      "decayedTotal": 0.869,
+      "decayedLosses": 0.8689,
+      "decayedTotal": 0.8689,
       "decayedWinRate": 0,
       "trend": "stable",
       "averageConfidence": 74,
@@ -13809,37 +13816,37 @@
       "grossProfitR": 0,
       "grossLossR": 1,
       "expectancyR": -1,
-      "weightedRealizedR": -0.869,
-      "edgeWeight": 0.869,
+      "weightedRealizedR": -0.8689,
+      "edgeWeight": 0.8689,
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Liquidity Sweep (Buy-Side)::NEWYORK": {
       "total": 1,
-      "resolved": 0,
-      "wins": 0,
+      "resolved": 1,
+      "wins": 1,
       "losses": 0,
-      "accuracy": 60,
-      "winRate": 60,
-      "decayedWins": 0,
+      "accuracy": 100,
+      "winRate": 100,
+      "decayedWins": 1,
       "decayedLosses": 0,
-      "decayedTotal": 0,
-      "decayedWinRate": 60,
+      "decayedTotal": 1,
+      "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 76,
-      "edgeSamples": 0,
-      "totalRealizedR": 0,
-      "grossProfitR": 0,
+      "edgeSamples": 1,
+      "totalRealizedR": 1.5,
+      "grossProfitR": 1.5,
       "grossLossR": 0,
-      "expectancyR": 0,
-      "weightedRealizedR": 0,
-      "edgeWeight": 0,
-      "decayedExpectancyR": 0,
-      "profitFactor": 0,
-      "profitFactorInfinite": false,
-      "lastUpdated": null
+      "expectancyR": 1.5,
+      "weightedRealizedR": 1.5,
+      "edgeWeight": 1,
+      "decayedExpectancyR": 1.5,
+      "profitFactor": null,
+      "profitFactorInfinite": true,
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     }
   },
   "strategyStateContextStats": {
@@ -13866,7 +13873,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::BUY::GBPJPY::30m::RANGING::LONDON_NY_OVERLAP": {
       "total": 1,
@@ -13916,7 +13923,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::BUY::GBPJPY::30m::COMPRESSION::NEWYORK": {
       "total": 1,
@@ -14016,7 +14023,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::BUY::GBPJPY::30m::RANGING::NEWYORK": {
       "total": 1,
@@ -14066,7 +14073,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bearish Engulfing::SELL::XAUUSD::15m::RANGING::LONDON": {
       "total": 1,
@@ -14091,7 +14098,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::BUY::GBPJPY::30m::BREAKOUT::LONDON_NY_OVERLAP": {
       "total": 1,
@@ -14116,7 +14123,7 @@
       "decayedExpectancyR": 1.494,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::BUY::GBPJPY::30m::RANGING::ASIAN": {
       "total": 1,
@@ -14166,7 +14173,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block::BUY::XAUUSD::1H::TRENDING::ASIAN": {
       "total": 1,
@@ -14211,12 +14218,12 @@
       "grossProfitR": 1.5,
       "grossLossR": 0,
       "expectancyR": 1.5,
-      "weightedRealizedR": 0.6305,
+      "weightedRealizedR": 0.6304,
       "edgeWeight": 0.4203,
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Liquidity Sweep (Sell-Side)::BUY::XAUUSD::30m::EXPANSION::ASIAN": {
       "total": 1,
@@ -14241,7 +14248,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block::BUY::XAUUSD::1H::COMPRESSION::LONDON_NY_OVERLAP": {
       "total": 1,
@@ -14316,7 +14323,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Break of Structure::SELL::XAUUSD::1H::BREAKOUT::NEWYORK": {
       "total": 1,
@@ -14341,7 +14348,7 @@
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Break of Structure::SELL::XAUUSD::5m::TRENDING::NEWYORK": {
       "total": 1,
@@ -14466,7 +14473,7 @@
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Break of Structure::SELL::XAUUSD::30m::EXPANSION::LONDON_NY_OVERLAP": {
       "total": 1,
@@ -14491,7 +14498,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure::SELL::XAUUSD::1H::RANGING::LONDON": {
       "total": 2,
@@ -14502,7 +14509,7 @@
       "winRate": 50,
       "decayedWins": 0.4599,
       "decayedLosses": 0.4706,
-      "decayedTotal": 0.9306,
+      "decayedTotal": 0.9305,
       "decayedWinRate": 49.43,
       "trend": "stable",
       "averageConfidence": 84,
@@ -14512,11 +14519,11 @@
       "grossLossR": 1,
       "expectancyR": 0.25,
       "weightedRealizedR": 0.2193,
-      "edgeWeight": 0.9306,
+      "edgeWeight": 0.9305,
       "decayedExpectancyR": 0.2357,
       "profitFactor": 1.5,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure::SELL::XAUUSD::1H::COMPRESSION::ASIAN": {
       "total": 1,
@@ -14525,9 +14532,9 @@
       "losses": 0,
       "accuracy": 100,
       "winRate": 100,
-      "decayedWins": 0.4625,
+      "decayedWins": 0.4624,
       "decayedLosses": 0,
-      "decayedTotal": 0.4625,
+      "decayedTotal": 0.4624,
       "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 83,
@@ -14537,11 +14544,11 @@
       "grossLossR": 0,
       "expectancyR": 1.5,
       "weightedRealizedR": 0.6937,
-      "edgeWeight": 0.4625,
+      "edgeWeight": 0.4624,
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Bearish Order Block::SELL::GBPJPY::15m::COMPRESSION::NEWYORK": {
       "total": 1,
@@ -14591,7 +14598,7 @@
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Bullish Order Block::BUY::XAUUSD::30m::COMPRESSION::ASIAN": {
       "total": 1,
@@ -14641,7 +14648,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Bearish Order Block::SELL::XAUUSD::15m::COMPRESSION::OFF_HOURS": {
       "total": 1,
@@ -14676,8 +14683,8 @@
       "accuracy": 0,
       "winRate": 0,
       "decayedWins": 0,
-      "decayedLosses": 0.869,
-      "decayedTotal": 0.869,
+      "decayedLosses": 0.8689,
+      "decayedTotal": 0.8689,
       "decayedWinRate": 0,
       "trend": "stable",
       "averageConfidence": 74,
@@ -14686,37 +14693,37 @@
       "grossProfitR": 0,
       "grossLossR": 1,
       "expectancyR": -1,
-      "weightedRealizedR": -0.869,
-      "edgeWeight": 0.869,
+      "weightedRealizedR": -0.8689,
+      "edgeWeight": 0.8689,
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Liquidity Sweep (Buy-Side)::SELL::XAUUSD::4H::EXPANSION::NEWYORK": {
       "total": 1,
-      "resolved": 0,
-      "wins": 0,
+      "resolved": 1,
+      "wins": 1,
       "losses": 0,
-      "accuracy": 60,
-      "winRate": 60,
-      "decayedWins": 0,
+      "accuracy": 100,
+      "winRate": 100,
+      "decayedWins": 1,
       "decayedLosses": 0,
-      "decayedTotal": 0,
-      "decayedWinRate": 60,
+      "decayedTotal": 1,
+      "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 76,
-      "edgeSamples": 0,
-      "totalRealizedR": 0,
-      "grossProfitR": 0,
+      "edgeSamples": 1,
+      "totalRealizedR": 1.5,
+      "grossProfitR": 1.5,
       "grossLossR": 0,
-      "expectancyR": 0,
-      "weightedRealizedR": 0,
-      "edgeWeight": 0,
-      "decayedExpectancyR": 0,
-      "profitFactor": 0,
-      "profitFactorInfinite": false,
-      "lastUpdated": null
+      "expectancyR": 1.5,
+      "weightedRealizedR": 1.5,
+      "edgeWeight": 1,
+      "decayedExpectancyR": 1.5,
+      "profitFactor": null,
+      "profitFactorInfinite": true,
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     }
   },
   "patternDirectionStateStats": {
@@ -14743,7 +14750,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Risk-Adjusted Trend Momentum::BUY::RANGING": {
       "total": 3,
@@ -14768,7 +14775,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::BUY::COMPRESSION": {
       "total": 1,
@@ -14818,7 +14825,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Risk-Adjusted Trend Momentum::BUY::BREAKOUT": {
       "total": 1,
@@ -14843,7 +14850,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bearish Engulfing::SELL::RANGING": {
       "total": 1,
@@ -14868,7 +14875,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::BUY::BREAKOUT": {
       "total": 1,
@@ -14893,7 +14900,7 @@
       "decayedExpectancyR": 1.494,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block::BUY::TRENDING": {
       "total": 1,
@@ -14938,12 +14945,12 @@
       "grossProfitR": 1.5,
       "grossLossR": 0,
       "expectancyR": 1.5,
-      "weightedRealizedR": 0.6305,
+      "weightedRealizedR": 0.6304,
       "edgeWeight": 0.4203,
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Liquidity Sweep (Sell-Side)::BUY::EXPANSION": {
       "total": 1,
@@ -14968,7 +14975,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block::BUY::COMPRESSION": {
       "total": 2,
@@ -15018,7 +15025,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Break of Structure::SELL::BREAKOUT": {
       "total": 2,
@@ -15043,7 +15050,7 @@
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Break of Structure::SELL::TRENDING": {
       "total": 1,
@@ -15077,9 +15084,9 @@
       "losses": 0,
       "accuracy": 100,
       "winRate": 100,
-      "decayedWins": 0.4625,
+      "decayedWins": 0.4624,
       "decayedLosses": 0,
-      "decayedTotal": 0.4625,
+      "decayedTotal": 0.4624,
       "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 75.5,
@@ -15089,11 +15096,11 @@
       "grossLossR": 0,
       "expectancyR": 1.5,
       "weightedRealizedR": 0.6937,
-      "edgeWeight": 0.4625,
+      "edgeWeight": 0.4624,
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Bearish Order Block::SELL::COMPRESSION": {
       "total": 4,
@@ -15103,8 +15110,8 @@
       "accuracy": 0,
       "winRate": 0,
       "decayedWins": 0,
-      "decayedLosses": 0.869,
-      "decayedTotal": 0.869,
+      "decayedLosses": 0.8689,
+      "decayedTotal": 0.8689,
       "decayedWinRate": 0,
       "trend": "stable",
       "averageConfidence": 73.5,
@@ -15113,12 +15120,12 @@
       "grossProfitR": 0,
       "grossLossR": 1,
       "expectancyR": -1,
-      "weightedRealizedR": -0.869,
-      "edgeWeight": 0.869,
+      "weightedRealizedR": -0.8689,
+      "edgeWeight": 0.8689,
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Bearish Order Block::SELL::EXPANSION": {
       "total": 1,
@@ -15168,7 +15175,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure::SELL::RANGING": {
       "total": 2,
@@ -15179,7 +15186,7 @@
       "winRate": 50,
       "decayedWins": 0.4599,
       "decayedLosses": 0.4706,
-      "decayedTotal": 0.9306,
+      "decayedTotal": 0.9305,
       "decayedWinRate": 49.43,
       "trend": "stable",
       "averageConfidence": 84,
@@ -15189,11 +15196,11 @@
       "grossLossR": 1,
       "expectancyR": 0.25,
       "weightedRealizedR": 0.2193,
-      "edgeWeight": 0.9306,
+      "edgeWeight": 0.9305,
       "decayedExpectancyR": 0.2357,
       "profitFactor": 1.5,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure::BUY::TRENDING": {
       "total": 1,
@@ -15218,32 +15225,32 @@
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Liquidity Sweep (Buy-Side)::SELL::EXPANSION": {
       "total": 1,
-      "resolved": 0,
-      "wins": 0,
+      "resolved": 1,
+      "wins": 1,
       "losses": 0,
-      "accuracy": 60,
-      "winRate": 60,
-      "decayedWins": 0,
+      "accuracy": 100,
+      "winRate": 100,
+      "decayedWins": 1,
       "decayedLosses": 0,
-      "decayedTotal": 0,
-      "decayedWinRate": 60,
+      "decayedTotal": 1,
+      "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 76,
-      "edgeSamples": 0,
-      "totalRealizedR": 0,
-      "grossProfitR": 0,
+      "edgeSamples": 1,
+      "totalRealizedR": 1.5,
+      "grossProfitR": 1.5,
       "grossLossR": 0,
-      "expectancyR": 0,
-      "weightedRealizedR": 0,
-      "edgeWeight": 0,
-      "decayedExpectancyR": 0,
-      "profitFactor": 0,
-      "profitFactorInfinite": false,
-      "lastUpdated": null
+      "expectancyR": 1.5,
+      "weightedRealizedR": 1.5,
+      "edgeWeight": 1,
+      "decayedExpectancyR": 1.5,
+      "profitFactor": null,
+      "profitFactorInfinite": true,
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     }
   },
   "patternStateStats": {
@@ -15270,7 +15277,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Risk-Adjusted Trend Momentum::RANGING": {
       "total": 3,
@@ -15295,7 +15302,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::COMPRESSION": {
       "total": 1,
@@ -15345,7 +15352,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Risk-Adjusted Trend Momentum::BREAKOUT": {
       "total": 1,
@@ -15370,7 +15377,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bearish Engulfing::RANGING": {
       "total": 1,
@@ -15395,7 +15402,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Engulfing::BREAKOUT": {
       "total": 1,
@@ -15420,7 +15427,7 @@
       "decayedExpectancyR": 1.494,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.742Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block::TRENDING": {
       "total": 1,
@@ -15465,12 +15472,12 @@
       "grossProfitR": 1.5,
       "grossLossR": 0,
       "expectancyR": 1.5,
-      "weightedRealizedR": 0.6305,
+      "weightedRealizedR": 0.6304,
       "edgeWeight": 0.4203,
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Liquidity Sweep (Sell-Side)::EXPANSION": {
       "total": 1,
@@ -15495,7 +15502,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Bullish Order Block::COMPRESSION": {
       "total": 2,
@@ -15545,7 +15552,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.902Z"
     },
     "Break of Structure::BREAKOUT": {
       "total": 2,
@@ -15570,7 +15577,7 @@
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.743Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure::TRENDING": {
       "total": 2,
@@ -15595,7 +15602,7 @@
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure::COMPRESSION": {
       "total": 2,
@@ -15604,9 +15611,9 @@
       "losses": 0,
       "accuracy": 100,
       "winRate": 100,
-      "decayedWins": 0.4625,
+      "decayedWins": 0.4624,
       "decayedLosses": 0,
-      "decayedTotal": 0.4625,
+      "decayedTotal": 0.4624,
       "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 75.5,
@@ -15616,11 +15623,11 @@
       "grossLossR": 0,
       "expectancyR": 1.5,
       "weightedRealizedR": 0.6937,
-      "edgeWeight": 0.4625,
+      "edgeWeight": 0.4624,
       "decayedExpectancyR": 1.5,
       "profitFactor": null,
       "profitFactorInfinite": true,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Bearish Order Block::COMPRESSION": {
       "total": 4,
@@ -15630,8 +15637,8 @@
       "accuracy": 0,
       "winRate": 0,
       "decayedWins": 0,
-      "decayedLosses": 0.869,
-      "decayedTotal": 0.869,
+      "decayedLosses": 0.8689,
+      "decayedTotal": 0.8689,
       "decayedWinRate": 0,
       "trend": "stable",
       "averageConfidence": 73.5,
@@ -15640,12 +15647,12 @@
       "grossProfitR": 0,
       "grossLossR": 1,
       "expectancyR": -1,
-      "weightedRealizedR": -0.869,
-      "edgeWeight": 0.869,
+      "weightedRealizedR": -0.8689,
+      "edgeWeight": 0.8689,
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Bearish Order Block::EXPANSION": {
       "total": 1,
@@ -15695,7 +15702,7 @@
       "decayedExpectancyR": -1,
       "profitFactor": 0,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Break of Structure::RANGING": {
       "total": 2,
@@ -15706,7 +15713,7 @@
       "winRate": 50,
       "decayedWins": 0.4599,
       "decayedLosses": 0.4706,
-      "decayedTotal": 0.9306,
+      "decayedTotal": 0.9305,
       "decayedWinRate": 49.43,
       "trend": "stable",
       "averageConfidence": 84,
@@ -15716,36 +15723,36 @@
       "grossLossR": 1,
       "expectancyR": 0.25,
       "weightedRealizedR": 0.2193,
-      "edgeWeight": 0.9306,
+      "edgeWeight": 0.9305,
       "decayedExpectancyR": 0.2357,
       "profitFactor": 1.5,
       "profitFactorInfinite": false,
-      "lastUpdated": "2026-12-11T05:21:19.744Z"
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     },
     "Liquidity Sweep (Buy-Side)::EXPANSION": {
       "total": 1,
-      "resolved": 0,
-      "wins": 0,
+      "resolved": 1,
+      "wins": 1,
       "losses": 0,
-      "accuracy": 60,
-      "winRate": 60,
-      "decayedWins": 0,
+      "accuracy": 100,
+      "winRate": 100,
+      "decayedWins": 1,
       "decayedLosses": 0,
-      "decayedTotal": 0,
-      "decayedWinRate": 60,
+      "decayedTotal": 1,
+      "decayedWinRate": 100,
       "trend": "stable",
       "averageConfidence": 76,
-      "edgeSamples": 0,
-      "totalRealizedR": 0,
-      "grossProfitR": 0,
+      "edgeSamples": 1,
+      "totalRealizedR": 1.5,
+      "grossProfitR": 1.5,
       "grossLossR": 0,
-      "expectancyR": 0,
-      "weightedRealizedR": 0,
-      "edgeWeight": 0,
-      "decayedExpectancyR": 0,
-      "profitFactor": 0,
-      "profitFactorInfinite": false,
-      "lastUpdated": null
+      "expectancyR": 1.5,
+      "weightedRealizedR": 1.5,
+      "edgeWeight": 1,
+      "decayedExpectancyR": 1.5,
+      "profitFactor": null,
+      "profitFactorInfinite": true,
+      "lastUpdated": "2026-12-11T05:26:41.903Z"
     }
   },
   "patternWeights": {
@@ -15777,27 +15784,27 @@
       "legacySamples": 0,
       "legacyWins": 0,
       "legacyLosses": 0,
-      "lastUpdated": "2026-12-11T05:21:19.745Z"
+      "lastUpdated": "2026-12-11T05:26:41.905Z"
     },
     "75": {
-      "total": 8,
-      "wins": 2,
+      "total": 9,
+      "wins": 3,
       "losses": 6,
-      "predictedConfidence": 74.38,
-      "actualRate": 25,
-      "calibrationError": -49.38,
-      "brierScore": 0.433262,
-      "lockedSamples": 8,
-      "lockedWins": 2,
+      "predictedConfidence": 74.56,
+      "actualRate": 33.33,
+      "calibrationError": -41.22,
+      "brierScore": 0.391522,
+      "lockedSamples": 9,
+      "lockedWins": 3,
       "lockedLosses": 6,
-      "lockedPredictedConfidence": 74.38,
-      "lockedActualRate": 25,
-      "lockedCalibrationError": -49.38,
-      "lockedBrierScore": 0.433262,
+      "lockedPredictedConfidence": 74.56,
+      "lockedActualRate": 33.33,
+      "lockedCalibrationError": -41.22,
+      "lockedBrierScore": 0.391522,
       "legacySamples": 0,
       "legacyWins": 0,
       "legacyLosses": 0,
-      "lastUpdated": "2026-12-11T05:21:19.745Z"
+      "lastUpdated": "2026-12-11T05:26:41.905Z"
     },
     "85": {
       "total": 8,
@@ -15817,7 +15824,7 @@
       "legacySamples": 0,
       "legacyWins": 0,
       "legacyLosses": 0,
-      "lastUpdated": "2026-12-11T05:21:19.745Z"
+      "lastUpdated": "2026-12-11T05:26:41.905Z"
     },
     "90": {
       "total": 1,
@@ -15837,29 +15844,29 @@
       "legacySamples": 0,
       "legacyWins": 0,
       "legacyLosses": 0,
-      "lastUpdated": "2026-12-11T05:21:19.745Z"
+      "lastUpdated": "2026-12-11T05:26:41.905Z"
     }
   },
   "finalConfidenceCalibration": {
     "65": {
-      "total": 2,
-      "wins": 0,
+      "total": 3,
+      "wins": 1,
       "losses": 2,
       "predictedConfidence": 67.2,
-      "actualRate": 0,
-      "calibrationError": -67.2,
-      "brierScore": 0.451585,
-      "lockedSamples": 2,
-      "lockedWins": 0,
+      "actualRate": 33.33,
+      "calibrationError": -33.87,
+      "brierScore": 0.336918,
+      "lockedSamples": 3,
+      "lockedWins": 1,
       "lockedLosses": 2,
       "lockedPredictedConfidence": 67.2,
-      "lockedActualRate": 0,
-      "lockedCalibrationError": -67.2,
-      "lockedBrierScore": 0.451585,
+      "lockedActualRate": 33.33,
+      "lockedCalibrationError": -33.87,
+      "lockedBrierScore": 0.336918,
       "legacySamples": 0,
       "legacyWins": 0,
       "legacyLosses": 0,
-      "lastUpdated": "2026-12-11T05:21:19.745Z"
+      "lastUpdated": "2026-12-11T05:26:41.905Z"
     },
     "70": {
       "total": 10,
@@ -15879,7 +15886,7 @@
       "legacySamples": 0,
       "legacyWins": 0,
       "legacyLosses": 0,
-      "lastUpdated": "2026-12-11T05:21:19.745Z"
+      "lastUpdated": "2026-12-11T05:26:41.905Z"
     },
     "75": {
       "total": 4,
@@ -15899,7 +15906,7 @@
       "legacySamples": 0,
       "legacyWins": 0,
       "legacyLosses": 0,
-      "lastUpdated": "2026-12-11T05:21:19.745Z"
+      "lastUpdated": "2026-12-11T05:26:41.905Z"
     },
     "80": {
       "total": 3,
@@ -15919,12 +15926,12 @@
       "legacySamples": 0,
       "legacyWins": 0,
       "legacyLosses": 0,
-      "lastUpdated": "2026-12-11T05:21:19.745Z"
+      "lastUpdated": "2026-12-11T05:26:41.905Z"
     }
   },
   "patternEvolution": {
     "recommendations": {},
-    "updatedAt": "2026-12-11T05:21:19.745Z"
+    "updatedAt": "2026-12-11T05:26:41.905Z"
   },
   "blacklistedPatterns": {},
   "optimization": {
@@ -15943,8 +15950,8 @@
       "Best market regime: RANGING",
       "Review Break of Structure_XAUUSD_1H"
     ],
-    "generatedAt": "2026-12-11T05:21:19.745Z"
+    "generatedAt": "2026-12-11T05:26:41.905Z"
   },
-  "lastLearningUpdate": "2026-12-11T05:21:19.746Z",
-  "updatedAt": "2026-12-11T05:21:19.746Z"
+  "lastLearningUpdate": "2026-12-11T05:26:41.905Z",
+  "updatedAt": "2026-12-11T05:26:41.907Z"
 }

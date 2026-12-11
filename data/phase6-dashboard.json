@@ -1,6 +1,6 @@
 {
   "version": "6.0.0",
-  "updatedAt": "2026-12-11T05:21:19.756Z",
+  "updatedAt": "2026-12-11T05:26:41.923Z",
   "distributions": {
     "aiScore": {
       "0-59": 0,
@@ -21,10 +21,10 @@
     "strategy": {
       "INTRADAY": {
         "total": 25,
-        "wins": 6,
+        "wins": 7,
         "losses": 8,
         "expired": 10,
-        "winRate": 42.9,
+        "winRate": 46.7,
         "averageRiskReward": 1.58
       },
       "SCALPING": {
@@ -47,10 +47,10 @@
     "pair": {
       "XAUUSD": {
         "total": 25,
-        "wins": 6,
+        "wins": 7,
         "losses": 9,
         "expired": 9,
-        "winRate": 40,
+        "winRate": 43.8,
         "averageRiskReward": 1.54
       },
       "GBPJPY": {
@@ -65,10 +65,10 @@
     "marketState": {
       "EXPANSION": {
         "total": 5,
-        "wins": 0,
+        "wins": 1,
         "losses": 3,
         "expired": 1,
-        "winRate": 0,
+        "winRate": 25,
         "averageRiskReward": 1.5
       },
       "RANGING": {
@@ -107,10 +107,10 @@
     "session": {
       "NEWYORK": {
         "total": 10,
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
         "expired": 7,
-        "winRate": 50,
+        "winRate": 66.7,
         "averageRiskReward": 1.6
       },
       "LONDON_NY_OVERLAP": {
@@ -149,10 +149,10 @@
     "patternRanking": {
       "Liquidity Sweep (Buy-Side)": {
         "total": 1,
-        "wins": 0,
+        "wins": 1,
         "losses": 0,
         "expired": 0,
-        "winRate": 0,
+        "winRate": 100,
         "averageRiskReward": 1.5
       },
       "Bullish Engulfing": {
@@ -219,13 +219,13 @@
     "signalsGenerated": 0,
     "averageConfidence": 0,
     "averageAIScore": 0,
-    "recentWinRate": 36.8,
-    "openSignals": 1,
+    "recentWinRate": 40,
+    "openSignals": 0,
     "blacklistedPatterns": 0,
-    "fetchDurationMs": 221,
-    "analysisDurationMs": 22,
-    "learningDurationMs": 9,
-    "saveDurationMs": 8,
-    "totalRuntimeMs": 267
+    "fetchDurationMs": 1013,
+    "analysisDurationMs": 28,
+    "learningDurationMs": 22,
+    "saveDurationMs": 15,
+    "totalRuntimeMs": 1086
   }
 }
