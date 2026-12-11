@@ -1,6 +1,6 @@
 {
   "version": "6.0.0",
-  "updatedAt": "2026-12-11T05:26:41.923Z",
+  "updatedAt": "2026-12-11T05:31:13.263Z",
   "distributions": {
     "aiScore": {
       "0-59": 0,
@@ -19,14 +19,6 @@
   },
   "performance": {
     "strategy": {
-      "INTRADAY": {
-        "total": 25,
-        "wins": 7,
-        "losses": 8,
-        "expired": 10,
-        "winRate": 46.7,
-        "averageRiskReward": 1.58
-      },
       "SCALPING": {
         "total": 10,
         "wins": 0,
@@ -34,6 +26,14 @@
         "expired": 6,
         "winRate": 0,
         "averageRiskReward": 1.7
+      },
+      "INTRADAY": {
+        "total": 25,
+        "wins": 7,
+        "losses": 8,
+        "expired": 10,
+        "winRate": 46.7,
+        "averageRiskReward": 1.58
       },
       "SWING": {
         "total": 2,
@@ -63,14 +63,6 @@
       }
     },
     "marketState": {
-      "EXPANSION": {
-        "total": 5,
-        "wins": 1,
-        "losses": 3,
-        "expired": 1,
-        "winRate": 25,
-        "averageRiskReward": 1.5
-      },
       "RANGING": {
         "total": 13,
         "wins": 1,
@@ -102,17 +94,17 @@
         "expired": 2,
         "winRate": 100,
         "averageRiskReward": 1.5
+      },
+      "EXPANSION": {
+        "total": 5,
+        "wins": 1,
+        "losses": 3,
+        "expired": 1,
+        "winRate": 25,
+        "averageRiskReward": 1.5
       }
     },
     "session": {
-      "NEWYORK": {
-        "total": 10,
-        "wins": 2,
-        "losses": 1,
-        "expired": 7,
-        "winRate": 66.7,
-        "averageRiskReward": 1.6
-      },
       "LONDON_NY_OVERLAP": {
         "total": 7,
         "wins": 3,
@@ -120,6 +112,14 @@
         "expired": 2,
         "winRate": 60,
         "averageRiskReward": 1.64
+      },
+      "NEWYORK": {
+        "total": 10,
+        "wins": 2,
+        "losses": 1,
+        "expired": 7,
+        "winRate": 66.7,
+        "averageRiskReward": 1.6
       },
       "OFF_HOURS": {
         "total": 3,
@@ -147,14 +147,6 @@
       }
     },
     "patternRanking": {
-      "Liquidity Sweep (Buy-Side)": {
-        "total": 1,
-        "wins": 1,
-        "losses": 0,
-        "expired": 0,
-        "winRate": 100,
-        "averageRiskReward": 1.5
-      },
       "Bullish Engulfing": {
         "total": 7,
         "wins": 1,
@@ -210,6 +202,14 @@
         "expired": 4,
         "winRate": 0,
         "averageRiskReward": 1.5
+      },
+      "Liquidity Sweep (Buy-Side)": {
+        "total": 1,
+        "wins": 1,
+        "losses": 0,
+        "expired": 0,
+        "winRate": 100,
+        "averageRiskReward": 1.5
       }
     },
     "learningGrowth": "improving"
@@ -222,10 +222,10 @@
     "recentWinRate": 40,
     "openSignals": 0,
     "blacklistedPatterns": 0,
-    "fetchDurationMs": 1013,
-    "analysisDurationMs": 28,
-    "learningDurationMs": 22,
-    "saveDurationMs": 15,
-    "totalRuntimeMs": 1086
+    "fetchDurationMs": 383,
+    "analysisDurationMs": 18,
+    "learningDurationMs": 6,
+    "saveDurationMs": 6,
+    "totalRuntimeMs": 419
   }
 }
