@@ -1,21 +1,6 @@
 {
   "history": [
     {
-      "timestamp": "2026-12-27T03:06:55.907Z",
-      "status": "ONLINE",
-      "signalsGenerated": 0,
-      "averageConfidence": 0,
-      "averageAIScore": 0,
-      "recentWinRate": 40,
-      "openSignals": 0,
-      "blacklistedPatterns": 0,
-      "fetchDurationMs": 559,
-      "analysisDurationMs": 32,
-      "learningDurationMs": 12,
-      "saveDurationMs": 11,
-      "totalRuntimeMs": 626
-    },
-    {
       "timestamp": "2026-12-27T03:11:51.520Z",
       "status": "ONLINE",
       "signalsGenerated": 0,
@@ -1483,8 +1468,15 @@
       "learningDurationMs": 9,
       "saveDurationMs": 8,
       "totalRuntimeMs": 152
+    },
+    {
+      "timestamp": "2026-12-27T11:22:09.662Z",
+      "status": "CRITICAL",
+      "reason": "data-fetch-failed",
+      "fetchDurationMs": 6125,
+      "totalRuntimeMs": 6133
     }
   ],
-  "updatedAt": "2026-12-27T11:16:12.447Z",
-  "lastStatus": "ONLINE"
+  "updatedAt": "2026-12-27T11:22:09.662Z",
+  "lastStatus": "CRITICAL"
 }
